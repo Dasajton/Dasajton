@@ -1,6 +1,6 @@
 # Hi, I'm David
 
-Product-focused Full-Stack Developer based in Dortmund, Germany.
+Product-focused Full-Stack Developer based in Schalksmühle, Germany.
 
 I build modern web applications, practical automation workflows and reliable self-hosted systems. My current focus is on turning real business requirements into maintainable products with TypeScript, modern web frameworks and AI-assisted development workflows.
 
